@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Впровадження штучного інтелекту: схема бізнес-процесу з автоматизованими кроками">
+<rect width="600" height="340" rx="16" fill="#f4f4f4"/>
+<g fill="#fff" stroke="#111" stroke-width="3">
+<rect x="50" y="70" width="130" height="64" rx="12"/>
+<rect x="235" y="70" width="130" height="64" rx="12"/>
+<rect x="420" y="70" width="130" height="64" rx="12"/>
+<rect x="235" y="206" width="130" height="64" rx="12"/>
+</g>
+<g stroke="#111" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 102h47M219 94l8 8-8 8"/>
+<path d="M365 102h47M404 94l8 8-8 8"/>
+<path d="M300 134v64M292 190l8 8 8-8"/>
+</g>
+<g fill="#ececec"><rect x="68" y="92" width="94" height="10" rx="5"/><rect x="68" y="110" width="60" height="10" rx="5"/>
+<rect x="438" y="92" width="94" height="10" rx="5"/><rect x="438" y="110" width="60" height="10" rx="5"/>
+<rect x="253" y="228" width="94" height="10" rx="5"/><rect x="253" y="246" width="60" height="10" rx="5"/></g>
+<circle cx="300" cy="102" r="20" fill="#111"/>
+<path d="M300 88l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+</svg>
