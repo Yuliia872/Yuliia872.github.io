@@ -41,3 +41,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .steps{padding-left:22px;font-size:15px;color:#333}
 .steps li{margin:6px 0}
 .about{max-width:680px}
+.about-row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.avatar{width:180px;height:180px;border-radius:16px;object-fit:cover;flex:none}
+.about-row>div{flex:1;min-width:240px}
